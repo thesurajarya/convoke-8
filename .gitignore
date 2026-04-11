@@ -1,0 +1,19 @@
+# Node
+node_modules/
+.env
+
+# Python
+__pycache__/
+venv/
+
+# Arduino
+*.bin
+*.elf
+
+# OS
+.DS_Store
+
+# backend/node-server/.env
+backend/node-server/.env
+
+# Documents/prototype/*
